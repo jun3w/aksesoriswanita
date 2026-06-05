@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinky Accessories</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>🎀 Pinky Accessories 🎀</h1>
+        <p>Aksesoris Cantik Untuk Kamu ✨</p>
+    </header>
+
+    <section class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500" alt="">
+            <h3>Jepit Rambut Pearl</h3>
+            <p>Rp 15.000</p>
+            <button onclick="addCart('Jepit Rambut Pearl',15000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1617038260897-41a1f4b0d297?w=500" alt="">
+            <h3>Kalung Butterfly</h3>
+            <p>Rp 35.000</p>
+            <button onclick="addCart('Kalung Butterfly',35000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500" alt="">
+            <h3>Gelang Korean Style</h3>
+            <p>Rp 20.000</p>
+            <button onclick="addCart('Gelang Korean Style',20000)">Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=500" alt="">
+            <h3>Anting Bunga</h3>
+            <p>Rp 18.000</p>
+            <button onclick="addCart('Anting Bunga',18000)">Tambah</button>
+        </div>
+
+    </section>
+
+    <section class="cart">
+        <h2>🛒 Keranjang Belanja</h2>
+
+        <ul id="cartList"></ul>
+
+        <h3 id="total">Total : Rp 0</h3>
+
+        <button class="checkout" onclick="checkoutWA()">
+            Checkout via WhatsApp 💖
+        </button>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
